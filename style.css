@@ -67,6 +67,8 @@ body{
 
 .section-title h2{
 
+    font-family: monospace;
+
     font-size:42px;
 
     margin-bottom:15px;
@@ -256,6 +258,8 @@ ul{
 
 .hero-left h1{
 
+    font-family:monospace;
+
     font-size:72px;
 
     line-height:1.1;
@@ -427,11 +431,12 @@ ul{
     right:20px;
 }
 
-.oop{
+.Python{
 
     bottom:70px;
     left:20px;
 }
+
 
 
 /* ==========================
